@@ -1,0 +1,26 @@
+{
+  "objective_pass_rate": 1.0,
+  "sub_scores": {
+    "renders": 1.0,
+    "watertight": 1.0,
+    "nonzero_volume": 1.0,
+    "fits_envelope": 1.0,
+    "min_wall": 1.0,
+    "body_count": 1.0
+  },
+  "passed": true,
+  "gate": "makerbench.code_cad_arena_runner.mesh_objective_gate",
+  "metrics": {
+    "body_count": 1,
+    "watertight_bodies": 1,
+    "largest_body_volume_mm3": 1368877.812,
+    "min_wall_mm": 2.9523,
+    "min_wall_floor_mm": 1.5,
+    "part_modules_compiled": 5,
+    "bbox_mm": [
+      71.75,
+      43.75,
+      1551.0
+    ]
+  }
+}

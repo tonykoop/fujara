@@ -1,0 +1,12 @@
+{
+  "schema": "makerbench-code-cad-arena-winner-v1",
+  "entrant": "cadam-fable-image",
+  "pipeline": "hero render image -> CADAM (local) -> Claude Fable 5 via OpenRouter -> OpenSCAD (local compile) -> mesh_objective_gate",
+  "instrument_id": "fujara",
+  "conversation": "http://localhost:3000/cadam/editor/ebdeaaf5-d96d-457f-b5cd-7d14369c2fa4",
+  "spec_basis": "FUJ-A2-STUDY family-spec row: 110Hz A2 open-open, bore 1550.96mm, ID 31.75mm, holes 68/73/83% (flue geometry placeholder - measurement-gated per design.md)",
+  "gate": "1.000 - PERFECT (first flawless image-pilot gate; ad-hoc study spec envelope [250,250,1800], min_wall 1.5, min_bodies 3 via module fallback)",
+  "generation_cost_usd": 0.5505,
+  "generated": true,
+  "date": "2026-07-02"
+}

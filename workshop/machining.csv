@@ -1,0 +1,10 @@
+piece,face,datum,feature,x0_in,x1_in,y_center_in,width_in,depth_in,inspection
+upper,joint,rough end,semicircular channel,0,71,0,1.25,0.625,through both ends; add sacrificial runout
+lower,joint,rough end,semicircular channel,0,71,0,1.25,0.625,through both ends; add sacrificial runout
+upper,outer flat,finished head,jet floor,0.25,1.725,0,0.5,0.02,open to window; square shoulders by hand
+upper,outer flat,finished head,window,1.725,2.125,0,0.5,to bore,finish by hand; preserve downstream splitting edge
+cap,underside,finished head,plenum,0.375,1.125,0,0.5,0.25,air inlet centered at x .750
+cap,top,finished head,inlet,0.75,0.75,0,0.375,into plenum,fit external hose socket on top
+paper only,upper,finished head,reach A,47.685,,0,,,mark only; no automatic drilling
+paper only,upper,finished head,reach B,51.035,,0,,,mark only; no automatic drilling
+paper only,upper,finished head,reach C,57.735,,0,,,mark only; no automatic drilling
